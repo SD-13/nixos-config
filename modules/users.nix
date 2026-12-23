@@ -18,6 +18,10 @@
     users.extraGroups.vboxusers.members = [ "jack" ];
 
     security.sudo.wheelNeedsPassword = false;
+    security.pki.caCertificateBlacklist = [
+  "Comodo AAA Services root"
+  "emSign ECC Root CA - G3"
+];
   };
 
 }

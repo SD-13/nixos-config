@@ -4,7 +4,7 @@
       consoleLogLevel = 0;
       kernelParams = [
         "quiet"
-          "rd.udev.log_level=3"
+        "rd.udev.log_level=3"
       ];
       loader = {
         efi.canTouchEfiVariables = true;
@@ -12,7 +12,7 @@
           enable = true;
           configurationLimit = 10;
         };
-        timeout = 0;
+        timeout = 25;
       };
     };
 

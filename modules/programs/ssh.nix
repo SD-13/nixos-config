@@ -13,12 +13,16 @@
 # };
     };
     programs.ssh = {
+      startAgent = true;
       extraConfig = ''
+        Host *
+        AddKeysToAgent yes
+
         Host work
-          Hostname 192.168.0.100
-          Port 22
-          User jack
-      '';
+        Hostname 192.168.0.100
+        Port 22
+        User jack
+        '';
     };
   };
 }

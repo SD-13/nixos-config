@@ -5,7 +5,7 @@
 
       settings = {
         main = {
-          font = "FantasqueSansM Nerd Font:size=17";
+          font = "FantasqueSansM Nerd Font:size=18";
           font-size-adjustment = 1;
         };
 

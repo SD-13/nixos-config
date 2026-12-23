@@ -37,6 +37,7 @@ in
       nixos.navidrome
       nixos.desktopApps
       nixos.k3s
+      nixos.ssh
     ];
   };
 
